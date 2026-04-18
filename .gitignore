@@ -1,0 +1,41 @@
+# ================================
+# 🔐 Environment (VERY IMPORTANT)
+# ================================
+.env
+.env.*
+
+# ================================
+# 🧠 IDE / Editor files
+# ================================
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Uncomment if you don’t want VS Code settings
+#.vscode/
+
+# ================================
+# 🧹 System / Misc junk
+# ================================
+*.log
+*.swp
+*.pyc
+.DS_Store
+
+# ================================
+# 🚀 Flutter (ONLY heavy folders removed)
+# ================================
+build/
+.dart_tool/
+.pub/
+
+# ================================
+# 📦 Node.js (if backend exists)
+# ================================
+node_modules/
+
+# ================================
+# ⚠️ Optional (keep repo clean)
+# ================================
+coverage/
